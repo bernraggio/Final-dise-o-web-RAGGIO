@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afuera</title>
+
+  
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="bg-white">
+
+  
+  <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+    <div class="container-md">
+
+      <a class="navbar-brand fw-bold text-uppercase" href="#inicio">Afuera</a>
+
+      
+      <button
+        class="navbar-toggler border"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-controls="menu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item"><a class="nav-link text-decoration-none" href="#inicio">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-decoration-none" href="#works">Aplicaciones</a></li>
+        </ul>
+
+        
+        <button
+          class="btn btn-primary ms-lg-3 mt-3 mt-lg-0"
+          data-bs-toggle="modal"
+          data-bs-target="#infoModal"
+          type="button"
+        >
+          Info
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <main>
+
+    
+    <section id="inicio" class="bg-white">
+      <div class="container-md py-5">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 text-center">
+            <img
+              src="imagenes/primera.png"
+              alt="Living con muebles claros"
+              class="img-fluid w-100 rounded-4 shadow-sm border"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="bg-white">
+      <div class="container-md py-5">
+        <div class="row justify-content-center text-center">
+          <div class="col-12 col-lg-8">
+            <h2 class="fw-bold mb-3">
+              ¿Qué pasa cuando algo conocido <br>
+              deja de comportarse como esperamos?
+            </h2>
+            <p class="text-secondary fst-italic">
+              Esta colección reúne objetos que, en su momento, pensaron fuera de la caja.
+              No se limitaron a cumplir con lo esperado.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="servicios" class="bg-white">
+      <div class="container-md py-5">
+        <div class="row g-4 text-center">
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0">
+              <h3 class="fw-bold text-uppercase mb-2">¿Por qué Afuera?</h3>
+              <p class="text-secondary">
+                Porque estos objetos, cuando aparecieron, no encajaban.
+                No seguían los caminos conocidos ni respondían a lo esperable.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0">
+              <h3 class="fw-bold text-uppercase mb-2">¿Por qué Afuera?</h3>
+              <p class="text-secondary">
+                “Afuera” no es solo un lugar. Es una actitud, una invitación a mirar de nuevo,
+                a diseñar desde otro lugar.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0">
+              <h3 class="fw-bold mb-2">Exhibición</h3>
+              <p class="text-secondary">
+                Hoy, los sacamos afuera del museo: Malba, Bellas Artes y CCK.
+                Te preguntamos: ¿quién piensa afuera hoy?
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="works" class="bg-white">
+      <div class="container-md py-5">
+
+        <div class="row mb-4">
+          <div class="col-12 col-lg-8">
+            <h2 class="fw-bold text-uppercase">Aplicaciones</h2>
+            <p class="text-secondary">Diseño del sistema de identidad.</p>
+          </div>
+        </div>
+
+        
+        <div class="row g-4 align-items-start">
+
+          <div class="col-12 col-md-6">
+            <img
+              src="imagenes/abajo1.png"
+              alt="Aplicación 1"
+              class="img-fluid w-100 rounded-4 shadow border"
+            >
+          </div>
+
+          <div class="col-12 col-md-6">
+            <img
+              src="imagenes/abajo2.png"
+              alt="Aplicación 2"
+              class="img-fluid w-100 rounded-4 shadow border"
+            >
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container-md text-center">
+      <a
+        href="mailto:bernarditaraggio@gmail.com"
+        class="text-white text-decoration-underline"
+        title="Mail"
+      >
+        bernarditaraggio@gmail.com
+      </a>
+    </div>
+  </footer>
+
+
+  <div class="modal fade" id="infoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Sobre Afuera</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body fst-italic">
+          Esta colección explora objetos que rompieron con la lógica dominante del diseño,
+          invitando a pensar qué significa “salir del molde” hoy.
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

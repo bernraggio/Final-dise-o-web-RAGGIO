@@ -1,0 +1,88 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap');
+
+
+:root{
+  --font-titulo: 'Inter', sans-serif;
+  --font-cuerpo: 'Source Sans 3', sans-serif;
+
+  --color-primario: #1E1E1E;
+  --color-secundario: #6C757D;
+  --color-acento: #4F46E5;
+
+
+  --bs-primary: var(--color-acento);
+
+}
+.text-secondary {
+  color: var(--color-secundario) !important; 
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body{
+  font-family: var(--font-cuerpo);
+  color: var(--color-primario);
+  line-height: 1.5;
+}
+
+
+h1, h2, h3{
+  font-family: var(--font-titulo);
+  font-weight: 700;
+}
+
+h2{
+  font-size: 2rem;  
+  line-height: 1.25;
+}
+
+p{
+  font-size: 1em;   
+  color: var(--color-secundario);
+}
+
+
+.modal-body{
+  font-style: italic;
+}
+
+
+.hero-img{
+  border-radius: 20px;
+}
+
+
+#servicios .card{
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+#servicios h3{
+  color: var(--color-primario);
+}
+
+
+#works img{
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+
+@media (max-width: 992px){
+  h2{ font-size: 1.8rem; }
+}
+
+@media (max-width: 768px){
+  h2{ font-size: 1.6rem; }
+  .hero-img{ border-radius: 14px; }
+}
